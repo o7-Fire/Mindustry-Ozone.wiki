@@ -1,1 +1,3 @@
-Welcome to the Mindustry-Ozone wiki!
+# Get Started
+
+1. [Installation](https://github.com/o7-Fire/Mindustry-Ozone/wiki/Installation)
