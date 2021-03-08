@@ -21,8 +21,13 @@
 
 ### Ozone
 `optional if you want to download directly from Mindustry`\
+Note: Ozone Desktop is an independent loader with some extension (Ozone Core + Desktop Extension + Loader)\
+Note: for Mindustry 124+ use Mindustry built in mods browser instead\
+Note: Dexed mean support for android, compatible with pc\
+Note: Ozone Desktop need to be installed manually\
 [Latest](https://github.com/o7-Fire/Mindustry-Ozone/releases) [Github]\
-[Nightly](https://github.com/o7-Fire/Mindustry-Ozone/actions) [Github] [Zipped and need github login]
+[Nightly](https://github.com/o7-Fire/Mindustry-Ozone/actions) [Github] [Zipped and need github login]\
+[Other Release](https://github.com/o7-Fire/Mindustry-Ozone/tags) [Github]
 
 ### Mindustry
 https://anuke.itch.io/mindustry \
