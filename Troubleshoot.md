@@ -23,6 +23,9 @@ Problem ordered by this:
 ### Init Error
  - RuntimeException("Recursion/Deadlock/Bug !!!"); ?
 
+### IndexOutOfBoundsException
+ - Bug
+
 ### RuntimeException("Recursion/Deadlock/Bug !!!");
  - A module failed to load properly
  - java.lang.NoSuchMethodError
