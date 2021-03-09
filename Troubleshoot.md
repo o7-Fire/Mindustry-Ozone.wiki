@@ -23,6 +23,9 @@ Problem ordered by this:
 ### Init Error
  - RuntimeException("Recursion/Deadlock/Bug !!!"); ?
 
+### Can't find src/schematic-pool.txt
+ - holy shit volas
+
 ### IndexOutOfBoundsException
  - Bug
 
