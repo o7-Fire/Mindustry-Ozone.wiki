@@ -1,9 +1,8 @@
 # Get Started
 
 0. [EULA](https://github.com/o7-Fire/Mindustry-Ozone/blob/master/Licenses/EULA.txt)
-1. [License](https://github.com/o7-Fire/Mindustry-Ozone/blob/master/Licenses/LICENSE%20v1.0.1)
+1. [Download](https://github.com/o7-Fire/Mindustry-Ozone/wiki/Download)
 2. [Installation](https://github.com/o7-Fire/Mindustry-Ozone/wiki/Installation)
-3. [Download](https://github.com/o7-Fire/Mindustry-Ozone/wiki/Download)
 4. [Inspiration](https://github.com/o7-Fire/Mindustry-Ozone/wiki/Preview)
 
 # Main Module
