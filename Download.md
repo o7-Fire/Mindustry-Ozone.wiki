@@ -1,3 +1,6 @@
+### Android/Ozone-Core user can skip this shenanigans
+
+
 You dont know how to download ozone? well heres how
 
 note: this doesnt work on android. we havent added support for that yet\
