@@ -35,6 +35,8 @@ Problem ordered by this:
  - Incompatible Mindustry version
  - Classloader failure (Ozone Desktop)
 
+### java.lang.NoSuchFieldError
+ - Incompatible Mindustry version
 
 ### java.lang.NoSuchClassError
  - Incompatible Mindustry version
