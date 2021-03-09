@@ -11,4 +11,6 @@
 4. [How to use Crasher](https://github.com/o7-Fire/Mindustry-Ozone/wiki/Crasher)
 5. [How to bypass kicks and bans](https://github.com/o7-Fire/Mindustry-Ozone/wiki/ResetUID)
 
+# Help
 
+6. [Troubleshoot](https://github.com/o7-Fire/Mindustry-Ozone/wiki/Troubleshoot)
