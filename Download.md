@@ -1,4 +1,4 @@
-### Android/Ozone-Core user can skip this shenanigans
+### Android/Release-Ozone-Core user can skip this shenanigans, use mods browser
 
 
 You dont know how to download ozone? well heres how
