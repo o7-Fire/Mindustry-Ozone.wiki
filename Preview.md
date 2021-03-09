@@ -23,5 +23,10 @@
 ![](https://cdn.discordapp.com/attachments/801061985034305556/812975333288574996/unknown.png)
 ![](https://cdn.discordapp.com/attachments/796869250533818418/818341234883690546/unknown.png)
 ![](https://cdn.discordapp.com/attachments/796869250533818418/818338346832494612/unknown.png)
-![]()
+![](https://media.discordapp.net/attachments/817424676762025987/818747552747749380/unknown.png?width=630&height=485)
+![](https://cdn.discordapp.com/attachments/817424676762025987/818748016366059540/update_go_brrrrrr.gif)
+Forbidden Combination
+
+![](https://cdn.discordapp.com/attachments/817424676762025987/818740709225922560/unknown.png)
+![](https://cdn.discordapp.com/attachments/817424676762025987/818739475068223488/unknown.png)
 ![]()
