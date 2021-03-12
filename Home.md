@@ -10,6 +10,7 @@
 1. [Usage](https://github.com/o7-Fire/Mindustry-Ozone/wiki/Usage)
 2. [How to use Crasher](https://github.com/o7-Fire/Mindustry-Ozone/wiki/Crasher)
 3. [How to bypass kicks and bans](https://github.com/o7-Fire/Mindustry-Ozone/wiki/ResetUID)
+4. [How to Find Servers](https://github.com/o7-Fire/Mindustry-Ozone/wiki/How-to-Find-Servers)
 
 # Help
 
