@@ -5,7 +5,7 @@
 2. [Installation](https://github.com/o7-Fire/Mindustry-Ozone/wiki/Installation)
 4. [Inspiration](https://github.com/o7-Fire/Mindustry-Ozone/wiki/Preview)
 
-# Main Module
+# How To
 
 1. [Usage](https://github.com/o7-Fire/Mindustry-Ozone/wiki/Usage)
 2. [How to use Crasher](https://github.com/o7-Fire/Mindustry-Ozone/wiki/Crasher)
