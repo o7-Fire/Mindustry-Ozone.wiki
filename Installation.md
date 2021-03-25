@@ -57,14 +57,8 @@ ps: it's free dimwit
 ###  or
 - open mindustry [124+]
 - open mod browser
-
-![](https://media.discordapp.net/attachments/796869250533818418/818336319998394398/unknown.png?width=586&height=204)
 - search ozone
-
-![](https://media.discordapp.net/attachments/796869250533818418/818333328817782835/unknown.png?width=562&height=644)
 - install it
-
-![](https://cdn.discordapp.com/attachments/796869250533818418/818333405149134868/unknown.png)
 - restart mindusty
 
 
@@ -87,7 +81,7 @@ Linux: /home/USERNAME/.local/share/Mindustry/mods/
 - open Mindustry
 - open Mods menu
 - Import mods
-- Select to the ozone file
+- Select to the mods file
 
 
 ```
