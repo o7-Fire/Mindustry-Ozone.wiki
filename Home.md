@@ -7,7 +7,7 @@
 
 # How To
 
-1. [Usage](https://github.com/o7-Fire/Mindustry-Ozone/wiki/Usage)
+1. if you don't know how to use it, i can assure you this is not for you
 
 # Help
 
