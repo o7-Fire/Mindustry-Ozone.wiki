@@ -55,12 +55,18 @@ ps: it's free dimwit
 ![](https://cdn.discordapp.com/attachments/796869250533818418/818332003791011861/unknown.png)
 
 ###  or
+Note: its removed due to some retard abuse it as hacking client
 - open mindustry [124+]
 - open mod browser
 - search ozone
 - install it
 - restart mindusty
 
+### or
+- open mods 
+- import mod
+- import from github
+- o7-Fire/Mindustry-Ozone
 
 
 ## `Every Mindustry mods`
